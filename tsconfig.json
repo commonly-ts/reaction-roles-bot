@@ -1,0 +1,19 @@
+{
+	"compilerOptions": {
+		"target": "es2025",
+		"module": "nodenext",
+		"moduleResolution": "nodenext",
+		"outDir": "lib",
+		"rootDir": "src",
+		"strict": true,
+		"allowSyntheticDefaultImports": true,
+		"sourceMap": true,
+		"paths": {
+			"@feature/*": ["./src/features/*"],
+			"@config": ["./src/config.ts"]
+		},
+		"typeRoots": ["node_modules/@types"]
+	},
+	"include": ["src"],
+	"exclude": ["node_modules", "lib"]
+}
